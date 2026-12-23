@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+/* IT Computer City — black website, black inner sections (owner's choice).
+   Logo red accent, white type, charcoal panels. Always dark. */
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #101014;
+  --surface2: #1a1a20;
+  --text: #f5f5f7;
+  --dim: #a1a1aa;
+  --border: #2a2a32;
+  --accent: #e30613;
+  --accent2: #3b82f6;
+  --good: #22c55e;
+  --on-accent: #ffffff;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+body {
+  background: #000;
+  color: var(--text);
+  font-family: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+.checker {
+  background: repeating-conic-gradient(#26262e 0 25%, #17171c 0 50%) 0 0 / 22px 22px;
+}

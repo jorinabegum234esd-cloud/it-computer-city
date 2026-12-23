@@ -1,0 +1,16 @@
+IT Computer City — GitHub Package
+==================================
+
+তুমি শুধু এই ZIP-টা extract করে, ভেতরের সব file/folder GitHub
+repository-তে upload করবে। তারপর README.md-র ধাপগুলো অনুসরণ করো:
+
+  ধাপ ১: GitHub repository বানিয়ে upload
+  ধাপ ২: Supabase-এ supabase/schema.sql চালানো (student login/database)
+  ধাপ ৩: Vercel-এ deploy + environment variable-এ API key বসানো
+  ধাপ ৪: YouTube OAuth Client ID বসানো
+
+মনে রেখো:
+- শুধু GitHub Pages-এ ফুল website চলবে না (login/database/AI-এর জন্য
+  Vercel + Supabase লাগবে)। README-তে কারণসহ বোঝানো আছে।
+- কোনো secret API key / password GitHub-এ upload করবে না।
+  Key বসানোর জায়গা শুধু Vercel-এর Environment Variables।

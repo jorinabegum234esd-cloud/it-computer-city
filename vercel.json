@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/u/:username", "destination": "/index.html" },
+    { "source": "/g/:slug", "destination": "/index.html" }
+  ]
+}
