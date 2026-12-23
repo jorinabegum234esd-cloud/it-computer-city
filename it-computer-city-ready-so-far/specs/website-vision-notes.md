@@ -1,0 +1,11 @@
+# Website vision additions (2026-12-23, owner voice/text)
+- Multi-platform stock publishing agent inside her website, per student account:
+  - Adobe Stock: share/drop files into Adobe Stock.
+  - VectorStock: package as ZIP with EPS + JPG image of same design (their rule).
+  - Shutterstock, Freepik: connect account, submit similarly.
+  - Behance: connect portfolio, create image here and publish to portfolio.
+- Two creation options: (1) image -> text prompt generator (already building), (2) prompt -> image generation.
+- Each student gets these options separately with their own connected accounts.
+- Logo: IT Computer City (red/black "it" symbol, oval ellipse). She asked remove "ICT Career Institute", enlarge "Computer City" below, keep ellipse, add creativity. Edited logo: workspace/imagine_media/media-generation-edit-the-first-image-this-logo-0-cb8abb48-4f1b-4bb9-be8e-de46c1dc1dd1.webp
+- Full website build started: "IT Computer City" umbrella site with logo in header, student login, all modules (Vector Editor, Link Hub, Prompt Generator, Prompt->Image, Stock Publisher, YouTube upload from site with student's own channel; video made elsewhere).
+- Website theme: black; inner sections black (dark theme, readable contrast).
